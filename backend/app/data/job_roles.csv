@@ -1,0 +1,14 @@
+role,description,required_skills
+Backend Developer,"Builds server-side applications, REST APIs and database layers. Focuses on reliability, performance and security of services.",Python|FastAPI|Django|Flask|REST APIs|PostgreSQL|SQL|SQLAlchemy|Docker|Git|Unit Testing|JWT
+Frontend Developer,"Builds responsive user interfaces and single page applications with modern JavaScript frameworks.",JavaScript|TypeScript|React|HTML|CSS|Redux|Tailwind CSS|REST APIs|Git|Unit Testing
+Full-Stack Developer,"Works across the whole web stack from user interface to database and deployment.",JavaScript|TypeScript|React|Node.js|Express.js|Python|SQL|PostgreSQL|REST APIs|Docker|Git|AWS
+Data Analyst,"Turns raw data into insight using queries, spreadsheets, dashboards and statistics.",SQL|Python|Pandas|NumPy|Data Analysis|Data Visualization|Statistics|Tableau|Power BI|Microsoft Excel|Matplotlib
+Data Scientist,"Builds statistical and machine learning models to answer business questions and predict outcomes.",Python|Pandas|NumPy|Scikit-learn|Machine Learning|Statistics|Feature Engineering|SQL|Matplotlib|Deep Learning|NLP
+Machine Learning Engineer,"Productionises machine learning models, owning training pipelines, deployment and monitoring.",Python|Machine Learning|Deep Learning|PyTorch|TensorFlow|Scikit-learn|Docker|AWS|Airflow|Git|CI/CD|SQL
+AI Application Engineer,"Builds products on top of large language models, including prompt design, retrieval and evaluation.",Python|LLMs|Generative AI|Prompt Engineering|NLP|FastAPI|REST APIs|Docker|Git|SQL
+Data Engineer,"Designs and maintains data pipelines, warehouses and processing jobs at scale.",Python|SQL|ETL|Spark|Airflow|PostgreSQL|AWS|Docker|Git|Linux|Scala
+DevOps Engineer,"Automates build, release and infrastructure, and keeps production systems healthy.",Linux|Docker|Kubernetes|Terraform|CI/CD|GitHub Actions|Jenkins|AWS|Bash|Nginx|Git|Python
+Cloud Engineer,"Designs and operates cloud infrastructure with a focus on scalability, cost and security.",AWS|Azure|GCP|Terraform|Kubernetes|Docker|Linux|CI/CD|Python|Cybersecurity
+Mobile Developer,"Builds native or cross-platform mobile applications for iOS and Android.",Kotlin|Swift|Android|iOS|React Native|Flutter|REST APIs|Git|Unit Testing
+QA Automation Engineer,"Designs automated test suites and quality processes for web and API products.",Test Automation|Unit Testing|Python|Java|JavaScript|CI/CD|JIRA|Agile|Git|SQL
+Cybersecurity Analyst,"Monitors, assesses and hardens systems against threats and vulnerabilities.",Cybersecurity|Linux|Python|Bash|OAuth|JWT|AWS|Docker|SQL

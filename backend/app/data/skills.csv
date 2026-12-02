@@ -1,0 +1,90 @@
+skill,category,aliases
+Python,Languages,
+JavaScript,Languages,js|ecmascript
+TypeScript,Languages,
+Java,Languages,
+C++,Languages,
+C#,Languages,csharp
+Golang,Languages,go lang
+Rust,Languages,
+Kotlin,Languages,
+Swift,Languages,
+PHP,Languages,
+Ruby,Languages,
+Scala,Languages,
+Bash,Languages,shell scripting
+SQL,Databases,t-sql|pl/sql
+HTML,Frontend,html5
+CSS,Frontend,css3
+React,Frontend,react.js|reactjs
+Next.js,Frontend,nextjs
+Vue,Frontend,vue.js|vuejs
+Angular,Frontend,angularjs
+Redux,Frontend,
+Tailwind CSS,Frontend,tailwind
+Node.js,Backend,nodejs
+Express.js,Backend,expressjs|express js
+FastAPI,Backend,
+Django,Backend,
+Flask,Backend,
+Spring Boot,Backend,springboot
+REST APIs,Backend,rest api|restful|restful apis|restful api
+GraphQL,Backend,
+Microservices,Backend,microservice
+PostgreSQL,Databases,postgres
+MySQL,Databases,
+MongoDB,Databases,mongo
+Redis,Databases,
+SQLite,Databases,
+SQLAlchemy,Databases,
+Elasticsearch,Databases,
+Machine Learning,Data & ML,ml
+Deep Learning,Data & ML,
+NLP,Data & ML,natural language processing
+Computer Vision,Data & ML,
+Scikit-learn,Data & ML,sklearn|scikit learn
+TensorFlow,Data & ML,
+PyTorch,Data & ML,
+Keras,Data & ML,
+Pandas,Data & ML,
+NumPy,Data & ML,
+Matplotlib,Data & ML,
+Statistics,Data & ML,statistical analysis
+Data Analysis,Data & ML,data analytics
+Data Visualization,Data & ML,data visualisation
+Feature Engineering,Data & ML,
+Power BI,Data & ML,powerbi
+Tableau,Data & ML,
+Microsoft Excel,Data & ML,ms excel|advanced excel
+Spark,Data & ML,apache spark|pyspark
+Airflow,Data & ML,apache airflow
+ETL,Data & ML,data pipelines|data pipeline
+LLMs,Data & ML,llm|large language models|large language model
+Generative AI,Data & ML,genai|gen ai
+Prompt Engineering,Data & ML,
+AWS,Cloud & DevOps,amazon web services
+Azure,Cloud & DevOps,microsoft azure
+GCP,Cloud & DevOps,google cloud
+Docker,Cloud & DevOps,
+Kubernetes,Cloud & DevOps,k8s
+Terraform,Cloud & DevOps,
+CI/CD,Cloud & DevOps,cicd|continuous integration|continuous deployment
+GitHub Actions,Cloud & DevOps,
+Jenkins,Cloud & DevOps,
+Linux,Cloud & DevOps,
+Nginx,Cloud & DevOps,
+Git,Tools,github|gitlab|version control
+Agile,Practices,scrum
+Unit Testing,Practices,pytest|jest|unit tests
+Test Automation,Practices,selenium|cypress|automated testing
+JIRA,Practices,
+System Design,Practices,
+Data Structures,Practices,algorithms|dsa|data structures and algorithms
+OOP,Practices,object-oriented programming|object oriented programming
+Android,Mobile,
+iOS,Mobile,
+React Native,Mobile,
+Flutter,Mobile,
+Cybersecurity,Security,information security|infosec
+OAuth,Security,oauth2
+JWT,Security,json web token|json web tokens
